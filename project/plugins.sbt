@@ -18,6 +18,6 @@ addSbtPlugin("org.scalameta" % "sbt-scalafmt" % "2.6.2")
 
 addSbtPlugin("com.thesamet" % "sbt-protoc" % "1.1.0-RC3")
 
-libraryDependencies += "com.thesamet.scalapb" %% "compilerplugin" % "0.11.21"
+libraryDependencies += "com.thesamet.scalapb" %% "compilerplugin" % "0.11.22"
 
 evictionErrorLevel := Level.Warn
