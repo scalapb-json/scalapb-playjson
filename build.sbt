@@ -144,8 +144,6 @@ val scalapbPlayJson = crossProject(JVMPlatform, JSPlatform, NativePlatform)
     )
   )
 
-commonSettings
-
 val noPublish = Seq(
   PgpKeys.publishLocalSigned := {},
   PgpKeys.publishSigned := {},
@@ -154,7 +152,10 @@ val noPublish = Seq(
   Compile / publishArtifact := false
 )
 
-noPublish
+lazy val scalapbPlayJsonRoot = rootProject.autoAggregate.settings(
+  commonSettings,
+  noPublish
+)
 
 lazy val commonSettings = Def.settings(
   scalapropsCoreSettings,
@@ -257,4 +258,3 @@ lazy val commonSettings = Def.settings(
 )
 
 val scalapbPlayJsonJVM = scalapbPlayJson.jvm
-val scalapbPlayJsonJS = scalapbPlayJson.js
