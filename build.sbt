@@ -204,19 +204,19 @@ lazy val commonSettings = Def.settings(
   ),
   Global / pomExtra := {
     <url>https://github.com/scalapb-json/scalapb-playjson</url>
-      <scm>
-        <connection>scm:git:github.com/scalapb-json/scalapb-playjson.git</connection>
-        <developerConnection>scm:git:git@github.com:scalapb-json/scalapb-playjson.git</developerConnection>
-        <url>github.com/scalapb-json/scalapb-playjson.git</url>
-        <tag>{tagOrHash.value}</tag>
-      </scm>
-      <developers>
-        <developer>
-          <id>xuwei-k</id>
-          <name>Kenji Yoshida</name>
-          <url>https://github.com/xuwei-k</url>
-        </developer>
-      </developers>
+    <scm>
+      <connection>scm:git:github.com/scalapb-json/scalapb-playjson.git</connection>
+      <developerConnection>scm:git:git@github.com:scalapb-json/scalapb-playjson.git</developerConnection>
+      <url>github.com/scalapb-json/scalapb-playjson.git</url>
+      <tag>{tagOrHash.value}</tag>
+    </scm>
+    <developers>
+      <developer>
+        <id>xuwei-k</id>
+        <name>Kenji Yoshida</name>
+        <url>https://github.com/xuwei-k</url>
+      </developer>
+    </developers>
   },
   publishTo := (if (isSnapshot.value) None else localStaging.value),
   (Compile / doc / scalacOptions) ++= {
